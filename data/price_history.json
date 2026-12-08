@@ -1055,6 +1055,10 @@
     "baseline": 8300.0,
     "drop_since": "2026-11-12"
   },
+  "kurs/risikoanalyse-i-praksis": {
+    "baseline": 3900.0,
+    "drop_since": null
+  },
   "kurs/saksbehandling-i-helse-og-omsorgssektoren": {
     "baseline": 14500.0,
     "drop_since": "2026-11-12"

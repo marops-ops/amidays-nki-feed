@@ -2499,6 +2499,35 @@
       <nki:sale_price_numeric>1950</nki:sale_price_numeric>
     </item>
     <item>
+      <custom_label_0>Kurs</custom_label_0>
+      <custom_label_1>Ledelse</custom_label_1>
+      <custom_label_2>kort</custom_label_2>
+      <custom_label_3>ikke_lanekassen</custom_label_3>
+      <fb_product_category>Interests &gt; Education &gt; Distance education</fb_product_category>
+      <feed_name>Risikoanalyse i praksis (ROS)</feed_name>
+      <internal_label>Risikoanalyse i praksis (ROS)</internal_label>
+      <g:id>kurs/risikoanalyse-i-praksis</g:id>
+      <g:title>Risikoanalyse i praksis (ROS) − kurs i ledelse</g:title>
+      <g:description>Kurs i risikoanalyse (ROS) for prosjektledere og ledere. Lær å vurdere risiko, prioritere tiltak og lage en plan for ditt eget prosjekt. Start i dag!</g:description>
+      <g:link>https://www.nki.no/kurs/risikoanalyse-i-praksis</g:link>
+      <g:image_link>https://cdn.sanity.io/images/hx9tb65h/production/41cce3888d4bb8111abc3f329b00e28424a8a059-2400x1605.jpg?rect=0,173,2400,1260&amp;w=1200&amp;h=630&amp;fm=jpg&amp;fit=crop</g:image_link>
+      <g:item_group_id>kurs/risikoanalyse-i-praksis</g:item_group_id>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>NKI Nettstudier</g:brand>
+      <g:price>3900.00 NOK</g:price>
+      <g:sale_price />
+      <g:sale_price_effective_date />
+      <g:google_product_category>utdanning &gt; kurs &gt; ledelse</g:google_product_category>
+      <g:product_type>Ledelse</g:product_type>
+      <g:ads_redirect>https://www.nki.no/kurs/risikoanalyse-i-praksis?utm_source=google&amp;utm_medium=cpc&amp;utm_campaign=kurs&amp;utm_content=kurs%2Frisikoanalyse-i-praksis</g:ads_redirect>
+      <nki:entity_type>kurs</nki:entity_type>
+      <nki:category>Ledelse</nki:category>
+      <nki:duration>4 uker</nki:duration>
+      <nki:price_numeric>3900</nki:price_numeric>
+      <nki:sale_price_numeric />
+    </item>
+    <item>
       <custom_label_0>Yrkesfag</custom_label_0>
       <custom_label_1>Yrkesfag</custom_label_1>
       <custom_label_2>medium</custom_label_2>
