@@ -481,7 +481,7 @@
   },
   "PG-0000053": {
     "baseline": 17900.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "PG-0000055": {
     "baseline": 49500.0,
@@ -541,15 +541,15 @@
   },
   "PG-0000179": {
     "baseline": 17900.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "PG-0000187": {
     "baseline": 41900.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "PG-0000191": {
     "baseline": 17900.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "PG-0000210": {
     "baseline": 7900.0,
@@ -557,35 +557,35 @@
   },
   "PG-0000214": {
     "baseline": 39900.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "PG-0000215": {
     "baseline": 39900.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "PG-0000216": {
     "baseline": 17900.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "PG-0000221": {
     "baseline": 17900.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "PG-0000222": {
     "baseline": 41900.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "PG-0000226": {
     "baseline": 41900.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "PG-0000227": {
     "baseline": 17900.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "PG-0000231": {
     "baseline": 28500.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "PG-0000232": {
     "baseline": 16900.0,
@@ -597,7 +597,7 @@
   },
   "PG-0000242": {
     "baseline": 30500.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "PG-0000243": {
     "baseline": 16900.0,
@@ -633,7 +633,7 @@
   },
   "PG-0001533": {
     "baseline": 39900.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "PG-0001534": {
     "baseline": 81500.0,
@@ -649,15 +649,15 @@
   },
   "PG-0001551": {
     "baseline": 20900.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "PG-0001552": {
     "baseline": 18900.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "PG-0001553": {
     "baseline": 15900.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "PG-0001555": {
     "baseline": 9900.0,
@@ -665,7 +665,7 @@
   },
   "PG-0001557": {
     "baseline": 24900.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "PG-0001559": {
     "baseline": 7900.0,
@@ -677,7 +677,7 @@
   },
   "PG-0001562": {
     "baseline": 39900.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "PG-0001563": {
     "baseline": 466650.0,
@@ -729,11 +729,11 @@
   },
   "PG-0001591": {
     "baseline": 41900.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "PG-0001592": {
     "baseline": 39500.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "PG-0001593": {
     "baseline": 466650.0,
@@ -753,15 +753,15 @@
   },
   "PG-0001635": {
     "baseline": 41900.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "PG-0001636": {
     "baseline": 17900.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "PG-0001641": {
     "baseline": 39500.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "PG-0001642": {
     "baseline": 49500.0,
@@ -769,19 +769,19 @@
   },
   "PG-0001643": {
     "baseline": 51900.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "PG-0001644": {
     "baseline": 53500.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "PG-0001645": {
     "baseline": 36900.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "PG-0001668": {
     "baseline": 28500.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "PG-0001669": {
     "baseline": 7900.0,
@@ -789,7 +789,7 @@
   },
   "PG-0001670": {
     "baseline": 28500.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "PG-0001671": {
     "baseline": 7900.0,
@@ -813,7 +813,7 @@
   },
   "PG-0001700": {
     "baseline": 52500.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "PG-0001721": {
     "baseline": 49500.0,
@@ -825,7 +825,7 @@
   },
   "PG-0001729": {
     "baseline": 25900.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "PG-0001741": {
     "baseline": 3900.0,
@@ -849,147 +849,147 @@
   },
   "PG-90000": {
     "baseline": 9900.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "PG-90001": {
     "baseline": 15900.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "PG-90002": {
     "baseline": 9900.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "PG-90003": {
     "baseline": 12400.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "PG-90005": {
     "baseline": 16400.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "PG-90007": {
     "baseline": 18900.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "PG-90008": {
     "baseline": 22900.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "enkeltemner/fysikk-forkurs": {
     "baseline": 9500.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "enkeltemner/innforing-i-markedsforing": {
     "baseline": 10400.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "enkeltemner/innforing-i-okonomistyring": {
     "baseline": 10400.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "enkeltemner/innforing-i-organisasjon-og-ledelse": {
     "baseline": 10400.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "enkeltemner/matematikk-forkurs": {
     "baseline": 12900.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "enkeltemner/revit-architecture": {
     "baseline": 31900.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "kurs/ai-i-arbeidslivet": {
     "baseline": 3900.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "kurs/arbeidsrett-personalansvar": {
     "baseline": 3900.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "kurs/arbeidsrett-rekruttering-og-onboarding": {
     "baseline": 3900.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "kurs/arbeidsrett-sykefravaer-og-oppfolging": {
     "baseline": 3900.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "kurs/autocad": {
     "baseline": 10400.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "kurs/baerekraftig-logistikk-og-sirkulaerokonomi": {
     "baseline": 3900.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "kurs/baerekraftsrapportering": {
     "baseline": 3900.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "kurs/baerekraftssertifisering-og-samfunnsansvar": {
     "baseline": 3900.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "kurs/digital-sikkerhet-for-ledere": {
     "baseline": 3900.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "kurs/digital-sikkerhet-sikker-pa-jobb": {
     "baseline": 3900.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "kurs/drosjeloyve-teorikurs": {
     "baseline": 8300.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "kurs/endringsledelse-metier": {
     "baseline": 3900.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "kurs/entreprenorskap-innovasjon-og-forretningsplan": {
     "baseline": 8300.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "kurs/ernaering-og-baerekraftig-kosthold": {
     "baseline": 8300.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "kurs/gevinstrealisering-i-prosjekter": {
     "baseline": 3900.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "kurs/grunnleggende-regnskap": {
     "baseline": 8300.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "kurs/hvordan-takle-hersketeknikker": {
     "baseline": 8300.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "kurs/innforing-i-baerekraftig-handel": {
     "baseline": 8300.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "kurs/innforing-i-digital-markedsforing": {
     "baseline": 8300.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "kurs/innforing-i-ledelse": {
     "baseline": 8300.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "kurs/introduksjon-til-logistikk": {
     "baseline": 3900.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "kurs/klimaregnskap-i-praksis": {
     "baseline": 3900.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "kurs/konflikter-pa-jobb": {
     "baseline": 8300.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "kurs/kritisk-tekning-ai": {
     "baseline": 3900.0,
@@ -997,63 +997,63 @@
   },
   "kurs/kritisk-tenkning-ai": {
     "baseline": 3900.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "kurs/kritisk-tenkning-ai-ledere": {
     "baseline": 3900.0,
-    "drop_since": "2026-11-18"
+    "drop_since": null
   },
   "kurs/kurs-i-brannvern-introduksjon": {
     "baseline": 3900.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "kurs/kurs-i-brannvern-risiko-og-forebygging": {
     "baseline": 3900.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "kurs/loyvekurs-for-person-og-godstransport": {
     "baseline": 14500.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "kurs/malrettet-prosjektstyring": {
     "baseline": 10400.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "kurs/okonomi-pa-1-2-3": {
     "baseline": 7900.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "kurs/okonomistyring-i-prosjekter": {
     "baseline": 3900.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "kurs/organisasjonspsykologi": {
     "baseline": 8300.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "kurs/pleieassistent": {
     "baseline": 14500.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "kurs/praktisk-hr-ledelse": {
     "baseline": 14500.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "kurs/prosjektledelse-fra-ide-til-plan": {
     "baseline": 3900.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "kurs/prosjektledelse-fra-plan-til-levert-prosjekt": {
     "baseline": 3900.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "kurs/radgivende-salg": {
     "baseline": 8300.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "kurs/relasjonsledelse-i-praksis": {
     "baseline": 8300.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "kurs/risikoanalyse-i-praksis": {
     "baseline": 3900.0,
@@ -1061,63 +1061,63 @@
   },
   "kurs/saksbehandling-i-helse-og-omsorgssektoren": {
     "baseline": 14500.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "kurs/selvledelse-i-praksis--utviklet-i-samarbeid-med-metier": {
     "baseline": 10400.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "kurs/sirkulaerokonomi-pa-1-2-3": {
     "baseline": 8300.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "kurs/sosiale-medier-og-innholdsmarkedsforing": {
     "baseline": 8300.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "kurs/strategisk-ledelse-og-innovasjon": {
     "baseline": 8300.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "kurs/stress-og-stressmestring": {
     "baseline": 10400.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "kurs/styrearbeid-i-praksis": {
     "baseline": 7900.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "kurs/supply-chain-management-og-helhetlig-logistikk": {
     "baseline": 3900.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "kurs/systematisk-ferdigstillelse": {
     "baseline": 9900.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "kurs/tjenestedesign-forbedre-kundeopplevelsen": {
     "baseline": 3900.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "kurs/tjenestedesign-forsta-kundeopplevelsen": {
     "baseline": 3900.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "kurs/trening-som-medisin": {
     "baseline": 10400.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "videregaende/enkeltfag/ambulansemedisin": {
     "baseline": 8300.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "videregaende/enkeltfag/biologi-1": {
     "baseline": 5950.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "videregaende/enkeltfag/biologi-2": {
     "baseline": 5950.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "videregaende/enkeltfag/eksamensboost-1p": {
     "baseline": 525.0,
@@ -1133,246 +1133,246 @@
   },
   "videregaende/enkeltfag/elektronisk-kommunikasjon": {
     "baseline": 8300.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "videregaende/enkeltfag/elektroniske-kretser-og-nettverk": {
     "baseline": 8300.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "videregaende/enkeltfag/energi-og-styresystemer-vg1": {
     "baseline": 8900.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "videregaende/enkeltfag/energi-og-styresystemer-vg2": {
     "baseline": 8900.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "videregaende/enkeltfag/engelsk-for-yrkesfag": {
     "baseline": 5950.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "videregaende/enkeltfag/engelsk-studieforberedende": {
     "baseline": 5950.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "videregaende/enkeltfag/fysikk-1": {
     "baseline": 5950.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "videregaende/enkeltfag/geofag-1": {
     "baseline": 5950.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "videregaende/enkeltfag/geografi-fellesfag": {
     "baseline": 5950.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "videregaende/enkeltfag/helse-og-sykdom-vg2": {
     "baseline": 8300.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "videregaende/enkeltfag/helse-og-sykdom-vg3": {
     "baseline": 16900.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "videregaende/enkeltfag/helsefremmende-arbeid-vg1": {
     "baseline": 8300.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "videregaende/enkeltfag/helsefremmende-arbeid-vg2": {
     "baseline": 8300.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "videregaende/enkeltfag/historie-pabygging": {
     "baseline": 5950.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "videregaende/enkeltfag/historie-studieforberedende": {
     "baseline": 5950.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "videregaende/enkeltfag/kjemi-1": {
     "baseline": 5950.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "videregaende/enkeltfag/kjemi-2": {
     "baseline": 5950.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "videregaende/enkeltfag/kommunikasjon-og-samhandling-for-ambulansefag": {
     "baseline": 8300.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "videregaende/enkeltfag/kommunikasjon-og-samhandling-for-barne-og-ungdomsarbeiderfag": {
     "baseline": 8300.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "videregaende/enkeltfag/kommunikasjon-og-samhandling-for-helse-og-oppvekstfag": {
     "baseline": 8300.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "videregaende/enkeltfag/kommunikasjon-og-samhandling-for-helsearbeiderfag": {
     "baseline": 8300.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "videregaende/enkeltfag/kommunikasjon-og-samhandling-for-helsesekretaer": {
     "baseline": 8300.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "videregaende/enkeltfag/kommunikasjon-og-samhandling-for-helseservicefag": {
     "baseline": 8300.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "videregaende/enkeltfag/kommunikasjon-og-samhandling-for-tannhelsesekretaerfag": {
     "baseline": 11500.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "videregaende/enkeltfag/kroppsoving-vg1-og-vg2": {
     "baseline": 5950.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "videregaende/enkeltfag/kroppsoving-vg3": {
     "baseline": 5950.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "videregaende/enkeltfag/matematikk-1p": {
     "baseline": 5950.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "videregaende/enkeltfag/matematikk-1p-y-for-elektro-og-datateknologi": {
     "baseline": 5950.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "videregaende/enkeltfag/matematikk-1p-y-for-helse-og-oppvekstfag": {
     "baseline": 5950.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "videregaende/enkeltfag/matematikk-1t": {
     "baseline": 5950.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "videregaende/enkeltfag/matematikk-2p": {
     "baseline": 5950.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "videregaende/enkeltfag/matematikk-2p-y": {
     "baseline": 5950.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "videregaende/enkeltfag/matematikk-r1": {
     "baseline": 5950.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "videregaende/enkeltfag/matematikk-r2": {
     "baseline": 5950.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "videregaende/enkeltfag/matematikk-s1": {
     "baseline": 5950.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "videregaende/enkeltfag/matematikk-s2": {
     "baseline": 5950.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "videregaende/enkeltfag/naturfag-for-elektro-og-datateknologi": {
     "baseline": 5950.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "videregaende/enkeltfag/naturfag-for-helse-og-oppvekstfag": {
     "baseline": 5950.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "videregaende/enkeltfag/naturfag-pabygging": {
     "baseline": 5950.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "videregaende/enkeltfag/naturfag-studieforberedende": {
     "baseline": 5950.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "videregaende/enkeltfag/norsk-for-yrkesfag": {
     "baseline": 5950.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "videregaende/enkeltfag/norsk-pabygging": {
     "baseline": 5950.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "videregaende/enkeltfag/norsk-studieforberedende": {
     "baseline": 5950.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "videregaende/enkeltfag/pedagogisk-arbeid": {
     "baseline": 8300.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "videregaende/enkeltfag/psykologi-1": {
     "baseline": 5950.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "videregaende/enkeltfag/religion-og-etikk": {
     "baseline": 5950.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "videregaende/enkeltfag/samfunnskunnskap-for-studieforberedende-og-yrkesfag": {
     "baseline": 5950.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "videregaende/enkeltfag/smittevern-tannanatomi-og-fysiologi": {
     "baseline": 11500.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "videregaende/enkeltfag/sosialkunnskap": {
     "baseline": 5950.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "videregaende/enkeltfag/sosiologi-og-sosialantropologi": {
     "baseline": 5950.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "videregaende/enkeltfag/yrkesliv-i-ambulansefag": {
     "baseline": 8300.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "videregaende/enkeltfag/yrkesliv-i-barne-og-ungdomsarbeiderfag": {
     "baseline": 8300.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "videregaende/enkeltfag/yrkesliv-i-helse-og-oppvekstfag-vg1": {
     "baseline": 8300.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "videregaende/enkeltfag/yrkesliv-i-helsearbeiderfag": {
     "baseline": 8300.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "videregaende/enkeltfag/yrkesliv-i-helsesekretaerfag": {
     "baseline": 16900.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "videregaende/enkeltfag/yrkesliv-i-helseservicefag": {
     "baseline": 8300.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "videregaende/enkeltfag/yrkesliv-i-tannhelsesekretaerfag": {
     "baseline": 19500.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "videregaende/yrkesfag/ambulansefaget": {
     "baseline": 17900.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "videregaende/yrkesfag/barne-og-ungdomsarbeiderfaget": {
     "baseline": 17900.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "videregaende/yrkesfag/helsearbeiderfaget": {
     "baseline": 17900.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   },
   "videregaende/yrkesfag/logistikkfaget": {
     "baseline": 17900.0,
-    "drop_since": "2026-11-12"
+    "drop_since": null
   }
 }
